@@ -2,7 +2,7 @@ name: Yevmiye.org
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/yayin.yml']
+    paths: ['.github/workflows/yayin.yml', '.requested-revision']
   workflow_dispatch:
   schedule:
     # Türkiye saatiyle yayına yakın 15 dakikada bir, kalan saatlerde saatte bir.
